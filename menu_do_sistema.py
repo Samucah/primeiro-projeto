@@ -17,6 +17,4 @@ elif opcao == "4":
     print("Opção de Remover Cliente selecionada.")
 else:
     print("Saindo do sistema. Até mais!")
-
-    
     
